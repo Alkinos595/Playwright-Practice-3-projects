@@ -16,13 +16,22 @@ Las tres son webs públicas de práctica y no pertenecen a este proyecto.
 
 ## Estructura
 
+Cada web es un proyecto completo, con sus propias capas. Lo que sirve a las tres vive en `utils/`.
+
 ```
 src/
-  pages/<web>/<pantalla>/   data, page y steps de cada pantalla
-  components/               piezas que se repiten en varias pantallas
-  fixtures/                 entrega los steps ya construidos a los tests
-  utils/                    tiempos y configuración
-tests/<web>/<pantalla>/     los tests
+  1-Sauce-Demo/
+    pages/<pantalla>/       data, page y steps de cada pantalla
+    components/             piezas que se repiten en varias pantallas
+    fixtures/               entrega los steps ya construidos a los tests
+  2-Toolshop/               igual
+  3-Automation-Exercise/    igual
+  utils/                    tiempos y configuración, comunes a las tres
+tests/
+  1-Sauce-Demo/<pantalla>/  los tests de cada web
+  2-Toolshop/
+  3-Automation-Exercise/
+  playground/               pruebas sueltas
 ```
 
 | Capa      | Qué hace                                                   |
@@ -38,9 +47,8 @@ Requiere Node.js 24 o superior.
 
 ```bash
 npm install
-npx playwright install chromium
-cp .env.example .env   # y rellenar BASE_URL
-npm test
+npx playwright install
+npx playwright test
 ```
 
 ## Progreso
