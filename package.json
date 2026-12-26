@@ -1,7 +1,7 @@
 {
   "name": "playwright-practice-3-projects",
   "version": "1.0.0",
-  "description": "Proyecto personal de automatización de pruebas E2E con **Playwright** y **TypeScript**, montado con la estructura por capas de un proyecto grande y practicado sobre tres webs de demostración.",
+  "description": "Proyecto personal de automatización de pruebas E2E con Playwright y TypeScript, montado con la estructura por capas de un proyecto grande y practicado sobre tres webs de demostración.",
   "main": "index.js",
   "scripts": {},
   "repository": {
