@@ -1,27 +1,29 @@
 {
-  "name": "playwright-practice-3-projects",
-  "version": "1.0.0",
-  "description": "Proyecto personal de automatización de pruebas E2E con Playwright y TypeScript, montado con la estructura por capas de un proyecto grande y practicado sobre tres webs de demostración.",
-  "main": "index.js",
-  "scripts": {
-    "test": "playwright test",
-    "test-c": "playwright test --project=chromium",
-    "typecheck": "tsc --noEmit"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/Alkinos595/Playwright-Practice-3-projects.git"
-  },
-  "keywords": [],
-  "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/Alkinos595/Playwright-Practice-3-projects/issues"
-  },
-  "homepage": "https://github.com/Alkinos595/Playwright-Practice-3-projects#readme",
-  "devDependencies": {
-    "@playwright/test": "^1.66.1",
-    "@types/node": "^26.6.12",
-    "prettier": "^3.10.3",
-    "typescript": "^6.0.3"
-  }
+	"name": "playwright-practice-3-projects",
+	"version": "1.0.0",
+	"description": "Proyecto personal de automatización de pruebas E2E con Playwright y TypeScript, montado con la estructura por capas de un proyecto grande y practicado sobre tres webs de demostración.",
+	"main": "index.js",
+	"scripts": {
+		"test": "playwright test",
+		"test-c": "playwright test --project=chromium",
+		"typecheck": "tsc --noEmit",
+		"format": "prettier --write .",
+		"format:check": "prettier --check ."
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/Alkinos595/Playwright-Practice-3-projects.git"
+	},
+	"keywords": [],
+	"type": "commonjs",
+	"bugs": {
+		"url": "https://github.com/Alkinos595/Playwright-Practice-3-projects/issues"
+	},
+	"homepage": "https://github.com/Alkinos595/Playwright-Practice-3-projects#readme",
+	"devDependencies": {
+		"@playwright/test": "^1.66.1",
+		"@types/node": "^26.6.12",
+		"prettier": "^3.10.3",
+		"typescript": "^6.0.3"
+	}
 }

@@ -6,11 +6,11 @@ Proyecto personal de automatización de pruebas E2E con **Playwright** y **TypeS
 
 ## Las tres webs
 
-| Web                                                     | Para qué                                                                |
-| ------------------------------------------------------- | ----------------------------------------------------------------------- |
-| [Sauce Demo](https://www.saucedemo.com)                 | Los primeros tests: inicio de sesión, productos y carrito               |
-| [Toolshop](https://practicesoftwaretesting.com)         | Flujos completos, fixtures, sesión, red y dos entornos                  |
-| [Automation Exercise](https://automationexercise.com)   | El reto final: automatizar un caso desde cero                           |
+| Web                                                   | Para qué                                                  |
+| ----------------------------------------------------- | --------------------------------------------------------- |
+| [Sauce Demo](https://www.saucedemo.com)               | Los primeros tests: inicio de sesión, productos y carrito |
+| [Toolshop](https://practicesoftwaretesting.com)       | Flujos completos, fixtures, sesión, red y dos entornos    |
+| [Automation Exercise](https://automationexercise.com) | El reto final: automatizar un caso desde cero             |
 
 Las tres son webs públicas de práctica y no pertenecen a este proyecto.
 
@@ -34,12 +34,12 @@ tests/
   playground/               pruebas sueltas
 ```
 
-| Capa      | Qué hace                                                   |
-| --------- | ---------------------------------------------------------- |
-| **data**  | Selectores y textos. Sin lógica                            |
-| **page**  | Acciones sueltas. La única capa que toca la página         |
-| **steps** | Flujos que combinan acciones                               |
-| **test**  | Llama a los steps y comprueba el resultado                 |
+| Capa      | Qué hace                                           |
+| --------- | -------------------------------------------------- |
+| **data**  | Selectores y textos. Sin lógica                    |
+| **page**  | Acciones sueltas. La única capa que toca la página |
+| **steps** | Flujos que combinan acciones                       |
+| **test**  | Llama a los steps y comprueba el resultado         |
 
 ## Cómo ejecutarlo
 
