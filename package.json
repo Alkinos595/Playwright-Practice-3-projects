@@ -1,7 +1,7 @@
 {
 	"name": "playwright-practice-3-projects",
 	"version": "1.0.0",
-	"description": "Proyecto personal de automatización de pruebas E2E con Playwright y TypeScript, montado con la estructura por capas de un proyecto grande y practicado sobre tres webs de demostración.",
+	"description": "Personal E2E test automation project with Playwright and TypeScript, built with the layered structure of a large project and practiced on three demo websites.",
 	"main": "index.js",
 	"scripts": {
 		"test": "playwright test",
@@ -27,6 +27,7 @@
 		"@types/node": "^26.6.12",
 		"@typescript-eslint/eslint-plugin": "^8.77.0",
 		"@typescript-eslint/parser": "^8.77.0",
+		"dotenv": "^18.0.10",
 		"eslint": "^10.17.0",
 		"eslint-config-prettier": "^10.2.0",
 		"eslint-plugin-playwright": "^2.12.3",

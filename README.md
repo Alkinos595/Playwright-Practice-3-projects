@@ -1,49 +1,49 @@
 # Playwright Practice - 3 projects
 
-Proyecto personal de automatización de pruebas E2E con **Playwright** y **TypeScript**, montado con la estructura por capas de un proyecto grande y practicado sobre tres webs de demostración.
+Personal E2E test automation project with **Playwright** and **TypeScript**, built with the layered structure of a large project and practiced on three demo websites.
 
-> En construcción: la estructura y los tests se añaden misión a misión.
+> Work in progress: the structure and the tests are added mission by mission.
 
-## Las tres webs
+## The three sites
 
-| Web                                                   | Para qué                                                  |
-| ----------------------------------------------------- | --------------------------------------------------------- |
-| [Sauce Demo](https://www.saucedemo.com)               | Los primeros tests: inicio de sesión, productos y carrito |
-| [Toolshop](https://practicesoftwaretesting.com)       | Flujos completos, fixtures, sesión, red y dos entornos    |
-| [Automation Exercise](https://automationexercise.com) | El reto final: automatizar un caso desde cero             |
+| Site                                                  | Purpose                                                     |
+| ----------------------------------------------------- | ----------------------------------------------------------- |
+| [Sauce Demo](https://www.saucedemo.com)               | The first tests: login, products and cart                   |
+| [Toolshop](https://practicesoftwaretesting.com)       | Full flows, fixtures, session, network and two environments |
+| [Automation Exercise](https://automationexercise.com) | The final challenge: automating a case from scratch         |
 
-Las tres son webs públicas de práctica y no pertenecen a este proyecto.
+All three are public practice sites and are not part of this project.
 
-## Estructura
+## Structure
 
-Cada web es un proyecto completo, con sus propias capas. Lo que sirve a las tres vive en `utils/`.
+Each site is a complete project with its own layers. Whatever is shared by all three lives in `utils/`.
 
 ```
 src/
   1-Sauce-Demo/
-    pages/<pantalla>/       data, page y steps de cada pantalla
-    components/             piezas que se repiten en varias pantallas
-    fixtures/               entrega los steps ya construidos a los tests
-  2-Toolshop/               igual
-  3-Automation-Exercise/    igual
-  utils/                    tiempos y configuración, comunes a las tres
+    pages/<screen>/         data, page and steps for each screen
+    components/             pieces reused across several screens
+    fixtures/               hands ready-made steps to the tests
+  2-Toolshop/               same
+  3-Automation-Exercise/    same
+  utils/                    timeouts and configuration, shared by all three
 tests/
-  1-Sauce-Demo/<pantalla>/  los tests de cada web
+  1-Sauce-Demo/<screen>/    the tests for each site
   2-Toolshop/
   3-Automation-Exercise/
-  playground/               pruebas sueltas
+  playground/               scratch tests
 ```
 
-| Capa      | Qué hace                                           |
-| --------- | -------------------------------------------------- |
-| **data**  | Selectores y textos. Sin lógica                    |
-| **page**  | Acciones sueltas. La única capa que toca la página |
-| **steps** | Flujos que combinan acciones                       |
-| **test**  | Llama a los steps y comprueba el resultado         |
+| Layer     | What it does                                         |
+| --------- | ---------------------------------------------------- |
+| **data**  | Selectors and texts. No logic                        |
+| **page**  | Single actions. The only layer that touches the page |
+| **steps** | Flows that combine actions                           |
+| **test**  | Calls the steps and checks the result                |
 
-## Cómo ejecutarlo
+## How to run it
 
-Requiere Node.js 24 o superior.
+Requires Node.js 24 or higher.
 
 ```bash
 npm install
@@ -51,10 +51,10 @@ npx playwright install
 npx playwright test
 ```
 
-## Progreso
+## Progress
 
-- [ ] El taller: configuración, estructura y test de ejemplo en verde
-- [ ] Sauce Demo: inicio de sesión correcto e incorrecto
-- [ ] Toolshop: flujo de punta a punta, fixtures y sesión guardada
-- [ ] Toolshop: etiquetas, dos entornos, red e integración continua
-- [ ] Automation Exercise: reto final
+- [ ] The workshop: configuration, structure and example test passing
+- [ ] Sauce Demo: successful and failed login
+- [ ] Toolshop: end-to-end flow, fixtures and saved session
+- [ ] Toolshop: tags, two environments, network and continuous integration
+- [ ] Automation Exercise: final challenge

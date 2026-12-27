@@ -1,23 +1,23 @@
 export default {
-	// Sangría y ancho
+	// Indentation and line width
 	useTabs: true,
 	tabWidth: 4,
 	printWidth: 120,
 
-	// Comillas, comas y puntuación
+	// Quotes, commas and punctuation
 	semi: true,
 	singleQuote: true,
 	quoteProps: 'consistent',
 	trailingComma: 'all',
 
-	// Objetos y funciones
+	// Objects and functions
 	bracketSpacing: true,
 	objectWrap: 'preserve',
 	arrowParens: 'always',
-	// Final de línea
+	// Line endings
 	endOfLine: 'lf',
 
-	// Experimentales
+	// Experimental
 	experimentalTernaries: false,
 	experimentalOperatorPosition: 'end',
 };
