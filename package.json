@@ -8,7 +8,9 @@
 		"test-c": "playwright test --project=chromium",
 		"typecheck": "tsc --noEmit",
 		"format": "prettier --write .",
-		"format:check": "prettier --check ."
+		"format:check": "prettier --check .",
+		"lint": "eslint .",
+		"lint:fix": "eslint . --fix"
 	},
 	"repository": {
 		"type": "git",
