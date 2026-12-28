@@ -33,6 +33,9 @@ export default defineConfig({
 		trace: 'retain-on-failure',
 		screenshot: 'only-on-failure',
 		video: 'retain-on-failure',
+
+		/* Sauce Demo and Toolshop use data-test; getByTestId() looks for data-testid by default */
+		testIdAttribute: 'data-test',
 	},
 
 	/* Configure projects for major browsers */
