@@ -1,13 +1,13 @@
 export type LoginProps = {
-	usernameLocator: string;
-	passwordLocator: string;
+	usernameInputLocator: string;
+	passwordInputLocator: string;
 	loginButtonLocator: string;
-	inventoryTestId: string;
+	inventoryContainerTestId: string;
 };
 
 export const loginProps: LoginProps = {
-	usernameLocator: '#user-name',
-	passwordLocator: '#password',
+	usernameInputLocator: '#user-name',
+	passwordInputLocator: '#password',
 	loginButtonLocator: '#login-button',
-	inventoryTestId: 'inventory-container',
+	inventoryContainerTestId: 'inventory-container',
 };
