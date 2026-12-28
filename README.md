@@ -48,13 +48,17 @@ Requires Node.js 24 or higher.
 ```bash
 npm install
 npx playwright install
+cp .env.example .env
 npx playwright test
 ```
 
+The `.env` file holds the address of each site. The example works as it is.
+
 ## Progress
 
-- [ ] The workshop: configuration, structure and example test passing
-- [ ] Sauce Demo: successful and failed login
+- [x] The workshop: configuration, structure and example test passing
+- [x] Sauce Demo: successful login
+- [ ] Sauce Demo: failed login
 - [ ] Toolshop: end-to-end flow, fixtures and saved session
 - [ ] Toolshop: tags, two environments, network and continuous integration
 - [ ] Automation Exercise: final challenge
