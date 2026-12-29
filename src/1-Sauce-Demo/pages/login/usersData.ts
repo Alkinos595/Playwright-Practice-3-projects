@@ -6,6 +6,11 @@ export type Credentials = {
 /* Public test data: the login page itself shows these users and their shared password */
 const COMMON_PASSWORD = 'secret_sauce';
 
+export const wrongCredentials: Credentials = {
+	username: 'wrong_user',
+	password: 'wrong_password',
+};
+
 export const validUser: Credentials = {
 	username: 'standard_user',
 	password: COMMON_PASSWORD,

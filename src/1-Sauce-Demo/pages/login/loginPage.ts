@@ -8,6 +8,7 @@ export class LoginPage {
 	readonly passwordInput: Locator;
 	readonly loginButton: Locator;
 	readonly inventoryContainer: Locator;
+	readonly errorMessage: Locator;
 	// 2. How to find each piece
 	constructor(page: Page) {
 		this.page = page;
@@ -15,6 +16,7 @@ export class LoginPage {
 		this.passwordInput = page.locator(loginProps.passwordInputLocator);
 		this.loginButton = page.locator(loginProps.loginButtonLocator);
 		this.inventoryContainer = page.getByTestId(loginProps.inventoryContainerTestId);
+		this.errorMessage = page.getByTestId(loginProps.errorMessageTestId);
 	}
 	// 3. What you can do, one action each
 	async goto() {
